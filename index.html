@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIAKAD - STIKES Papua SEHAT NABIRE</title>
+    
+    <!-- Google Fonts & FontAwesome Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- File CSS Terpisah -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Container Utama Background Gedung -->
+    <div class="bg-overlay"></div>
+
+    <div class="page-wrapper">
+        <div class="main-content">
+            
+            <!-- SISI KIRI: Branding, Logo & Carousel Kutipan -->
+            <div class="left-container">
+                <!-- Logo Utama (Ganti path logo jika diperlukan) -->
+                <div class="logo-wrapper animate-float">
+                    <img src="img/logo.png" alt="Logo STIKES Papua SEHAT Nabire" class="main-logo">
+                </div>
+
+                <h1 class="heading-main animate-fade-down">SISTEM INFORMASI AKADEMIK</h1>
+                <h2 class="heading-sub animate-fade-down">Sekolah Tinggi Ilmu Kesehatan Papua Sehat Nabire</h2>
+
+                <!-- Carousel / Slider 5 Kutipan Layanan Akademik -->
+                <div class="carousel-container animate-fade-up">
+                    <div class="carousel-track" id="quoteCarousel">
+                        <!-- Slide 1 -->
+                        <div class="carousel-slide active">
+                            “ layanan akademik yang baik, transparan, efektif, dan efisien termasuk layananakademik diperguruan tinggi. ”
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="carousel-slide">
+                            “ Mewujudkan tenaga kesehatan profesional, unggul, dan berdedikasi tinggi untuk Tanah Papua. ”
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="carousel-slide">
+                            “ Kemudahan akses KRS, Nilai, dan Informasi Akademik Terpadu secara Real-Time. ”
+                        </div>
+                        <!-- Slide 4 -->
+                        <div class="carousel-slide">
+                            “ Menjamin mutu pendidikan tinggi kesehatan berstandar nasional di Kabupaten Nabire. ”
+                        </div>
+                        <!-- Slide 5 -->
+                        <div class="carousel-slide">
+                            “ Pelayanan akademik berbasis digital menuju tata kelola kampus yang modern dan inovatif. ”
+                        </div>
+                    </div>
+
+                    <!-- Carousel Dots / Indicators -->
+                    <div class="carousel-dots" id="carouselDots">
+                        <span class="dot active" onclick="goToSlide(0)"></span>
+                        <span class="dot" onclick="goToSlide(1)"></span>
+                        <span class="dot" onclick="goToSlide(2)"></span>
+                        <span class="dot" onclick="goToSlide(3)"></span>
+                        <span class="dot" onclick="goToSlide(4)"></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SISI KANAN: Form Login Card -->
+            <div class="right-container">
+                <div class="login-card animate-card-entry">
+                    
+                    <!-- Icon Toga Biru Ditengahkan Presisi Sesuai Gambar -->
+                    <div class="toga-badge-center">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+
+                    <!-- Header Text Card -->
+                    <div class="card-brand">SIAKAD</div>
+                    <div class="card-subtitle">Sistem Informasi Akademik</div>
+                    <div class="card-institution">STIKES Papua SEHAT NABIRE</div>
+
+                    <!-- Form Login -->
+                    <form id="siakadLoginForm">
+                        <input type="hidden" id="selectedRole" name="role" value="Mahasiswa">
+
+                        <!-- Input Username -->
+                        <div class="input-group">
+                            <input type="text" id="username" class="custom-input" placeholder=" " autocomplete="off" required>
+                            <label for="username" class="input-label"><i class="fa-solid fa-user icon-input"></i> Username / NIM / NIDN</label>
+                        </div>
+
+                        <!-- Input Password -->
+                        <div class="input-group">
+                            <input type="password" id="password" class="custom-input" placeholder=" " autocomplete="off" required>
+                            <label for="password" class="input-label"><i class="fa-solid fa-lock icon-input"></i> Password</label>
+                        </div>
+
+                        <!-- Role Selection Tabs -->
+                        <div class="role-selector">
+                            <button type="button" class="role-btn active" onclick="selectRole(this, 'Mahasiswa')">Mahasiswa</button>
+                            <button type="button" class="role-btn" onclick="selectRole(this, 'Dosen')">Dosen</button>
+                            <button type="button" class="role-btn" onclick="selectRole(this, 'Admin')">Admin</button>
+                        </div>
+
+                        <!-- Checkbox Ingat Saya -->
+                        <div class="checkbox-container">
+                            <input type="checkbox" id="ingatSaya">
+                            <label for="ingatSaya">Ingat Saya</label>
+                        </div>
+
+                        <!-- Tombol Login Hijau 3D -->
+                        <button type="submit" class="btn-login-3d">
+                            <span>Login Sistem</span>
+                        </button>
+                    </form>
+
+                    <!-- Footer Internal Card -->
+                    <div class="card-inner-footer">
+                        @2026 Sekolah Tinggi Ilmu Kesehatan Papua SEHAT<br>
+                        Support by SIAKAD BadakiiCoding
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- FOOTER HALAMAN UTAMA -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <p>&copy; 2026 STIKES Papua SEHAT Nabire - Central Papua. All Rights Reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privasi</a> | 
+                    <a href="#">Bantuan</a> | 
+                    <a href="#">Kontak IT Support</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Gorden Hijau Sisi Kanan -->
+    <div class="curtain-right"></div>
+
+    <!-- File JS Terpisah -->
+    <script src="script.js"></script>
+</body>
+</html>
